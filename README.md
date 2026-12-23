@@ -47,14 +47,14 @@ $ cd <项目目录>
 
 ### 2. 安装依赖
 
-请确保你使用的是 Python 3.11 或 3.12，然后安装项目所需依赖：
+请使用 Python 3.11 或 3.12，在新建的虚拟环境中安装依赖。旧环境中仅重新运行 `pip install` 会保留存在安全漏洞的 `orjson`。
 
 ```bash
 $ python -m pip install -r requirements.txt
 $ python -m pip check
 ```
 
-Pillow 已固定到安全修复版 13.0.0，Gradio 升级为官方支持 Pillow 13 的 6.32.0。直接安装官方发行包即可。详情与验证边界见 [Pillow 安全更新说明](docs/pillow-security.md)。
+Gradio 6.34.0 已改用 [meteorjson 3.13.0](https://pypi.org/project/meteorjson/3.13.0/)，移除了对 `orjson` 的依赖。Pillow 仍固定为 13.0.0，详见 [Pillow 安全更新说明](docs/pillow-security.md)。
 
 ### 3. 下载模型参数文件
 

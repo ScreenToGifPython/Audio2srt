@@ -64,7 +64,7 @@ import pytest
 
 def test_patched_versions():
     assert version("Pillow") == "13.0.0"
-    assert version("gradio") == "6.32.0"
+    assert version("gradio") == "6.34.0"
     pillow_requirement, = [
         Requirement(item) for item in requires("gradio")
         if Requirement(item).name.lower() == "pillow"
